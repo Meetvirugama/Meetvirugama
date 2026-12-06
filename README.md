@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:8b5cf6&height=220&section=header&text=Meet%20Virugama&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:8b5cf6&height=220&section=header&text=Meet%20Virugama&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI-ML%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+AI+that+thinks.+Leading+teams+that+win.;Agentic+AI+%7C+RAG+%7C+LLMs+%7C+LangGraph;FastAPI+%7C+React+%7C+PyTorch+%7C+PostgreSQL;Hackathon+builder+%E2%80%A2+SIH+2026+%E2%80%A2+Hackout+2026;DA-IICT+%E2%80%A2+Gujarat%2C+India" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+AI+that+thinks.+Leading+teams+that+win.;Contributor+to+AURA+%E2%80%94+DAU's+official+AI+assistant;Agentic+AI+%7C+RAG+%7C+LLMs+%7C+LangGraph;FastAPI+%7C+React+%7C+PyTorch+%7C+PostgreSQL;Hackathon+builder+%E2%80%A2+SIH+2026+%E2%80%A2+Hackout+2026;DA-IICT+%E2%80%A2+Gujarat%2C+India" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -22,9 +22,9 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" />
 
-### About Me
+### 👋 About Me
 
 <table>
 <tr>
@@ -34,7 +34,7 @@ I am a **B.Tech student at DA-IICT** specializing in **Artificial Intelligence &
 
 Currently focused on **Agentic AI**, **repository-aware RAG**, and **production ML systems** — building with LangGraph, pgvector, FastAPI and React, and shipping live on Vercel, Render and Azure.
 
-- **Current Focus:** AI-Powered Software Development Platform (agentic code intelligence) · AI Club Platform
+- **Current Focus:** [AURA](https://github.com/Aura-DAU/aura), DAU's official AI assistant · AI-Powered Software Development Platform
 - **Recently Shipped:** VidyutVaani (Hackout 2026) · CyberLens (SIH 2026) · AgriMesh · EduScribe AI
 - **Learning:** *Hands-On ML with Scikit-Learn & TensorFlow* (Ch 1–19)
 - **Ask me about:** AI, ML, GenAI, NLP, RAG, React, Node.js
@@ -48,50 +48,43 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
 </tr>
 </table>
 
----
+<img src="assets/divider.svg" width="100%" />
 
-### Technical Proficiency
+### 🛠️ Tech Stack
 
-**AI / ML**
-![Python](https://img.shields.io/badge/Python-312E81?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-312E81?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-312E81?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-312E81?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-312E81?style=flat-square&logo=xgboost&logoColor=white)
+<div align="center">
 
-**GenAI & Agents**
-![LangChain](https://img.shields.io/badge/LangChain-4338CA?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-4338CA?style=flat-square&logo=langgraph&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-4338CA?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4338CA?style=flat-square&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-4338CA?style=flat-square&logo=groq&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-4338CA?style=flat-square&logo=huggingface&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4338CA?style=flat-square&logo=postgresql&logoColor=white)
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark" /><br/><br/>
 
-**Backend & Data**
-![FastAPI](https://img.shields.io/badge/FastAPI-64748B?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-64748B?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-64748B?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-64748B?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-64748B?style=flat-square&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-64748B?style=flat-square&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-64748B?style=flat-square&logo=docker&logoColor=white)
+**GenAI & Agents**<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" /> <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" /> <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" /><br/><br/>
 
-**Frontend & Deploy**
-![TypeScript](https://img.shields.io/badge/TypeScript-64748B?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-64748B?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-64748B?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-64748B?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-64748B?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-64748B?style=flat-square&logo=threedotjs&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-64748B?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-64748B?style=flat-square&logo=render&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-64748B?style=flat-square&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-64748B?style=flat-square&logo=git&logoColor=white)
+**Backend & Data**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,redis,supabase,docker,nginx&theme=dark" /><br/><br/>
 
----
+**Frontend & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,vercel,azure,git,github,linux&theme=dark" />
 
-### Featured Projects
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+### 🚀 Featured Projects
+
+<div align="center">
+  <a href="https://github.com/Aura-DAU/aura"><img src="assets/aura-banner.svg" width="100%" alt="AURA — DAU's AI assistant" /></a>
+  <br/><br/>
+  <a href="https://github.com/Aura-DAU/aura"><img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://aura.dau.ac.in/"><img src="https://img.shields.io/badge/Live-aura.dau.ac.in-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Team%20Project-Contributor-3B82F6?style=for-the-badge" />
+</div>
+
+<p align="center"><b>AURA</b> is Dhirubhai Ambani University's official AI assistant, built as a PWA. Students and faculty sign in with university Google SSO and ask about academics, timetables, policies and placements. A <b>LangGraph</b> agent answers from a hybrid <b>Qdrant + BM25</b> index with reranking and role-based access, and runs on a self-hosted <b>Qwen3-32B</b> served by vLLM. It can also look up ERP data and book meetings on Google Calendar.</p>
+
+<p align="center"><code>Next.js 16</code> <code>FastAPI</code> <code>LangGraph</code> <code>Qdrant</code> <code>vLLM</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
+
+<br/>
 
 <table width="100%">
   <tr>
@@ -102,7 +95,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://ai-powered-software-development-pla-ivory.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">A repository-aware <b>agentic software engineering</b> platform: indexes GitHub repos (tree-sitter AST, symbol graphs, hybrid <b>pgvector + full-text</b> retrieval), answers questions with file/line citations, reviews code, generates tests, and runs approval-gated agent tasks that end in a draft PR.</p>
+      <p>A repository-aware <b>agentic software engineering</b> platform: indexes GitHub repos (tree-sitter AST, symbol graphs, hybrid <b>pgvector + full-text</b> retrieval), answers questions with file/line citations, reviews code, generates tests, and runs approval-gated agent tasks that end in a draft PR.</p>
       <br/>
       <p align="center"><code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>pgvector</code> <code>Redis</code> <code>LLM Agents</code></p>
     </td>
@@ -113,7 +106,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://ai-powered-renewable-generation-for.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify"><b>Hackout 2026</b> project. Probabilistic solar &amp; wind generation forecasting plus <b>CERC deviation-penalty optimisation</b> that turns forecast uncertainty into the cheapest day-ahead schedule for Indian renewable plants.</p>
+      <p><b>Hackout 2026</b> project. Probabilistic solar &amp; wind generation forecasting plus <b>CERC deviation-penalty optimisation</b> that turns forecast uncertainty into the cheapest day-ahead schedule for Indian renewable plants.</p>
       <br/>
       <p align="center"><code>Python</code> <code>FastAPI</code> <code>React</code> <code>Azure</code> <code>Forecasting</code></p>
     </td>
@@ -126,7 +119,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://agri-n-regenerative-agricultural-in.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">A 3-tier AI platform for <b>precision farming</b>: React dashboards and maps, a Node.js/Express gateway with PostgreSQL, and a <b>FastAPI</b> AI engine for satellite analysis, <b>Gemini</b> computer vision and generative agronomy.</p>
+      <p>A 3-tier AI platform for <b>precision farming</b>: React dashboards and maps, a Node.js/Express gateway with PostgreSQL, and a <b>FastAPI</b> AI engine for satellite analysis, <b>Gemini</b> computer vision and generative agronomy.</p>
       <br/>
       <p align="center"><code>React</code> <code>Node.js</code> <code>FastAPI</code> <code>Gemini</code> <code>PostgreSQL</code></p>
     </td>
@@ -136,7 +129,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://github.com/Meetvirugama/EduScribe-AI"><img src="https://img.shields.io/badge/View%20Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">Turns lecture videos and YouTube links into study material: <b>faster-whisper</b> transcription, a 9-stage CV keyframe + OCR pipeline, and LLM-generated notes, quizzes, flashcards and mind maps, with semantic search and live SSE progress.</p>
+      <p>Turns lecture videos and YouTube links into study material: <b>faster-whisper</b> transcription, a 9-stage CV keyframe + OCR pipeline, and LLM-generated notes, quizzes, flashcards and mind maps, with semantic search and live SSE progress.</p>
       <br/>
       <p align="center"><code>Python</code> <code>Whisper</code> <code>OpenCV</code> <code>RAG</code> <code>React</code> <code>Docker</code></p>
     </td>
@@ -148,7 +141,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://github.com/Meetvirugama/NexusIQ"><img src="https://img.shields.io/badge/View%20Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">An enterprise AI assistant built on the <b>LangGraph ReAct</b> framework that decides on its own when to search the web, read uploaded PDFs (RAG) or analyse images, all behind one chat interface.</p>
+      <p>An enterprise AI assistant built on the <b>LangGraph ReAct</b> framework that decides on its own when to search the web, read uploaded PDFs (RAG) or analyse images, all behind one chat interface.</p>
       <br/>
       <p align="center"><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>Vision</code> <code>TypeScript</code></p>
     </td>
@@ -159,7 +152,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://transit-ops-smart-transport-operati.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">A full-stack platform for <b>fleet operations</b>: vehicles, drivers, trip dispatch, maintenance scheduling and fuel logs, replacing spreadsheets with conflict-free scheduling.</p>
+      <p>A full-stack platform for <b>fleet operations</b>: vehicles, drivers, trip dispatch, maintenance scheduling and fuel logs, replacing spreadsheets with conflict-free scheduling.</p>
       <br/>
       <p align="center"><code>React 19</code> <code>Node.js</code> <code>Express 5</code> <code>PostgreSQL</code></p>
     </td>
@@ -172,7 +165,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://ai-club-website-lyart.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">The college AI Club's platform: event management, a dynamic form builder, member and project showcase, Google OAuth, and an integrated <b>Gemini</b> AI assistant.</p>
+      <p>The college AI Club's platform: event management, a dynamic form builder, member and project showcase, Google OAuth, and an integrated <b>Gemini</b> AI assistant.</p>
       <br/>
       <p align="center"><code>TypeScript</code> <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Gemini</code></p>
     </td>
@@ -183,7 +176,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://career-path-pro-flame.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">A full-stack ML app that predicts student <b>placement probability</b> and expected salary using <b>XGBoost</b>, with a FastAPI backend and React frontend.</p>
+      <p>A full-stack ML app that predicts student <b>placement probability</b> and expected salary using <b>XGBoost</b>, with a FastAPI backend and React frontend.</p>
       <br/>
       <p align="center"><code>Python</code> <code>FastAPI</code> <code>XGBoost</code> <code>React</code></p>
     </td>
@@ -196,7 +189,7 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
         <a href="https://basic-voting-system.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
       </div>
       <br/>
-      <p align="justify">A gamified <b>prediction polls &amp; voting</b> platform with a coin economy, check-in streaks, reputation levels, JWT auth and anti-fraud checks, backed by SQLite or Supabase.</p>
+      <p>A gamified <b>prediction polls &amp; voting</b> platform with a coin economy, check-in streaks, reputation levels, JWT auth and anti-fraud checks, backed by SQLite or Supabase.</p>
       <br/>
       <p align="center"><code>React</code> <code>Express</code> <code>Supabase</code> <code>JWT</code></p>
     </td>
@@ -205,29 +198,27 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
 
 **More on GitHub:** [CyberLens (SIH 2026)](https://github.com/Meetvirugama/Attack_Forecasting) · [ML Modal Explainer](https://github.com/Meetvirugama/ML-MODAL-EXPLAINER) · [AgroPlatform ERP](https://github.com/Meetvirugama/OfflineStoreWebsite) · [NOTES](https://github.com/Meetvirugama/NOTES) · [Robotics IE410](https://github.com/Meetvirugama/robotics-project-ie410) · [PDF Maker Tool](https://github.com/Meetvirugama/PDF_MAKER_TOOL77) · [QAMeet](https://github.com/Meetvirugama/QAMeet-Short-for-Question-and-Answer-Meeting) · [SchoolWebPage](https://github.com/Meetvirugama/SchoolWebPage)
 
----
+<img src="assets/divider.svg" width="100%" />
 
-### GitHub Statistics
+### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Meetvirugama&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=3B82F6&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Meetvirugama&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=3B82F6&currStreakLabel=8B5CF6" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Meetvirugama&theme=tokyonight" width="100%" />
 </div>
-<br>
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Meetvirugama&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&langs_count=8" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Meetvirugama&theme=tokyonight" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=Meetvirugama&theme=tokyonight&hide_border=true&background=1A1B27&ring=8B5CF6&fire=3B82F6&currStreakLabel=8B5CF6" width="49%" />
 </div>
-<br>
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Meetvirugama&bg_color=0D1117&color=8B5CF6&line=3B82F6&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Meetvirugama&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Meetvirugama&theme=tokyonight" width="49%" />
 </div>
-
 <br>
 <div align="center">
   <img src="https://raw.githubusercontent.com/Meetvirugama/Meetvirugama/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
 </div>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 > *"It's not about having the best algorithm — it's about solving the right problem."*
 

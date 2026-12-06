@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b2e"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6">
+        <animate attributeName="stop-color" values="#3b82f6;#8b5cf6;#ec4899;#3b82f6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#8b5cf6">
+        <animate attributeName="stop-color" values="#8b5cf6;#ec4899;#3b82f6;#8b5cf6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.2"/>
+    </linearGradient>
+    <style>
+      .node { fill: #1e2235; stroke: #3b3f5c; stroke-width: 1.2; }
+      .lbl { fill: #c9d1d9; font-size: 13px; font-weight: 600; }
+      .sub { fill: #8b949e; font-size: 11px; }
+      .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: 120px 130px; }
+      .ring { animation: ring 3s ease-out infinite; transform-origin: 120px 130px; }
+      .fade1 { animation: fade 0.8s ease-out 0.2s both; }
+      .fade2 { animation: fade 0.8s ease-out 0.5s both; }
+      .fade3 { animation: fade 0.8s ease-out 0.8s both; }
+      @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+      @keyframes ring { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(1.6); opacity: 0; } }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="899" height="259" rx="18" fill="none" stroke="#30363d"/>
+
+  <circle class="ring" cx="120" cy="130" r="60" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+  <circle class="pulse" cx="120" cy="130" r="70" fill="url(#orb)"/>
+  <circle cx="120" cy="130" r="26" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
+  <text x="120" y="137" text-anchor="middle" fill="#e9d5ff" font-size="20" font-weight="700">AI</text>
+
+  <g class="fade1">
+    <text x="220" y="78" fill="url(#title)" font-size="46" font-weight="800" letter-spacing="6">AURA</text>
+    <text x="222" y="104" fill="#8b949e" font-size="15">Official AI assistant of Dhirubhai Ambani University · aura.dau.ac.in</text>
+  </g>
+
+  <g class="fade2">
+    <path d="M 252 172 H 828" stroke="url(#line)" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/>
+    </path>
+
+    <rect class="node" x="222" y="152" width="96" height="40" rx="10"/>
+    <text class="lbl" x="270" y="176" text-anchor="middle">Next.js PWA</text>
+
+    <rect class="node" x="344" y="152" width="96" height="40" rx="10"/>
+    <text class="lbl" x="392" y="176" text-anchor="middle">FastAPI</text>
+
+    <rect class="node" x="466" y="152" width="96" height="40" rx="10"/>
+    <text class="lbl" x="514" y="176" text-anchor="middle">LangGraph</text>
+
+    <rect class="node" x="588" y="152" width="110" height="40" rx="10"/>
+    <text class="lbl" x="643" y="176" text-anchor="middle">Qdrant + BM25</text>
+
+    <rect class="node" x="724" y="152" width="140" height="40" rx="10"/>
+    <text class="lbl" x="794" y="176" text-anchor="middle">vLLM · Qwen3-32B</text>
+
+    <circle r="4" fill="#c4b5fd">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 270 172 H 794"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4" fill="#93c5fd">
+      <animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M 270 172 H 794"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g class="fade3">
+    <text class="sub" x="222" y="224">Agentic RAG · role-based access · ERP lookups · Google Calendar booking · 4-node GPU cluster</text>
+  </g>
+</svg>
