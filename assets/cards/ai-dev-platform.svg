@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#121826"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient><clipPath id="c"><rect width="440" height="200" rx="14"/></clipPath>
+    <style>
+      .in { animation: in .8s ease-out both; }
+      @keyframes in { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)"><rect width="440" height="200" fill="url(#bg)"/>
+    <circle cx="440" cy="0" r="90" fill="none" stroke="#8b5cf6" opacity="0.10"/>
+    <circle cx="440" cy="0" r="130" fill="none" stroke="#8b5cf6" opacity="0.06"/>
+  </g>
+  <rect x=".5" y=".5" width="439" height="199" rx="14" fill="none" stroke="#30363d"/>
+  <rect x="28" y="0" width="44" height="2" fill="url(#accent)"/>
+  <g class="in">
+  <text x="28" y="38" fill="#a78bfa" font-size="10.5" font-weight="600" letter-spacing="1.8">AGENTIC AI · DEVTOOLS</text>
+  <text x="28" y="68" fill="#f0f6fc" font-size="20" font-weight="700">AI Software Development Platform</text>
+  <circle cx="370" cy="34" r="3.5" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="380" y="38" fill="#3fb950" font-size="11.5" font-weight="600">Live</text>
+  <text x="28" y="98" fill="#8b949e" font-size="13.5">Repository-aware coding agent: indexes repos, answers with</text>
+  <text x="28" y="118" fill="#8b949e" font-size="13.5">citations, reviews code and opens approval-gated PRs.</text>
+  <rect x="28" y="150" width="60" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="38" y="166" fill="#c9d1d9" font-size="11.5" font-weight="500">Python</text>
+  <rect x="96" y="150" width="66" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="106" y="166" fill="#c9d1d9" font-size="11.5" font-weight="500">FastAPI</text>
+  <rect x="170" y="150" width="53" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="180" y="166" fill="#c9d1d9" font-size="11.5" font-weight="500">React</text>
+  <rect x="231" y="150" width="73" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="241" y="166" fill="#c9d1d9" font-size="11.5" font-weight="500">pgvector</text>
+  <rect x="312" y="150" width="53" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="322" y="166" fill="#c9d1d9" font-size="11.5" font-weight="500">Redis</text>
+  </g>
+</svg>

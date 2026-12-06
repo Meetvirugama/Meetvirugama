@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#121826"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="900" height="270" rx="18"/></clipPath>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .eyebrow { fill:#a78bfa; font-size:12px; font-weight:600; letter-spacing:2.4px; }
+      .name { fill:#f0f6fc; font-size:48px; font-weight:700; letter-spacing:-0.5px; }
+      .meta { fill:#8b949e; font-size:15px; }
+      .lead { fill:#c9d1d9; font-size:16px; }
+      .rot { fill:#c4b5fd; font-size:16px; font-weight:600; }
+      .chip { fill:#161b22; stroke:#30363d; }
+      .chipt { fill:#c9d1d9; font-size:12px; font-weight:500; }
+      .in { animation: in .9s ease-out both; }
+      .in2 { animation: in .9s ease-out .3s both; }
+      @keyframes in { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="900" height="270" fill="url(#bg)"/>
+    <rect width="900" height="270" fill="url(#grid)"/>
+    
+    <g transform="translate(780 110)">
+      <circle r="34" fill="none" stroke="#8b5cf6" opacity="0.32"/>
+      <circle r="62" fill="none" stroke="#8b5cf6" opacity="0.18"/>
+      <circle r="90" fill="none" stroke="#8b5cf6" opacity="0.09"/>
+      <circle r="34" fill="none" stroke="#8b5cf6">
+        <animate attributeName="r" values="34;154" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="34" fill="none" stroke="#8b5cf6">
+        <animate attributeName="r" values="34;154" dur="4.5s" begin="2.25s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0" dur="4.5s" begin="2.25s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="9" fill="url(#accent)"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="899" height="269" rx="18" fill="none" stroke="#30363d"/>
+  <rect x="48" y="0" width="72" height="2" fill="url(#accent)"/>
+  <g class="in">
+    <text class="eyebrow" x="48" y="56">AI / ML ENGINEER · FULL-STACK DEVELOPER</text>
+    <text class="name" x="46" y="112">Meet Virugama</text>
+    <text class="meta" x="48" y="142">B.Tech, AI &amp; ML · DA-IICT (Dhirubhai Ambani University) · Gujarat, India</text>
+    <text class="lead" x="48" y="176">Currently building</text>
+    <text x="216" y="176" class="rot" opacity="0">agentic RAG systems<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0000;0.0200;0.2300;0.2500;1.0000" dur="12s" repeatCount="indefinite"/></text><text x="216" y="176" class="rot" opacity="0">AURA, DAU&#x27;s AI assistant<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2500;0.2700;0.4800;0.5000;1.0000" dur="12s" repeatCount="indefinite"/></text><text x="216" y="176" class="rot" opacity="0">production ML platforms<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5000;0.5200;0.7300;0.7500;1.0000" dur="12s" repeatCount="indefinite"/></text><text x="216" y="176" class="rot" opacity="0">developer tools powered by LLMs<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.7500;0.7700;0.9800;1.0000;1.0000" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <g class="in2">
+    <rect class="chip" x="48" y="206" width="136" height="30" rx="15"/><text class="chipt" x="61" y="225">AURA contributor</text>
+    <rect class="chip" x="194" y="206" width="108" height="30" rx="15"/><text class="chipt" x="207" y="225">Hackout 2026</text>
+    <rect class="chip" x="312" y="206" width="205" height="30" rx="15"/><text class="chipt" x="325" y="225">Smart India Hackathon 2026</text>
+    <rect class="chip" x="527" y="206" width="143" height="30" rx="15"/><text class="chipt" x="540" y="225">10+ deployed apps</text>
+  </g>
+</svg>
