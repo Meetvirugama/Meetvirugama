@@ -1,86 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
   <defs>
+    <clipPath id="card"><rect width="900" height="236" rx="16"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b2e"/>
+      <stop offset="100%" stop-color="#121826"/>
     </linearGradient>
-    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#3b82f6">
-        <animate attributeName="stop-color" values="#3b82f6;#8b5cf6;#ec4899;#3b82f6" dur="6s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#8b5cf6">
-        <animate attributeName="stop-color" values="#8b5cf6;#ec4899;#3b82f6;#8b5cf6" dur="6s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.95"/>
-      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.2"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
     </linearGradient>
     <style>
-      .node { fill: #1e2235; stroke: #3b3f5c; stroke-width: 1.2; }
-      .lbl { fill: #c9d1d9; font-size: 13px; font-weight: 600; }
-      .sub { fill: #8b949e; font-size: 11px; }
-      .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: 120px 130px; }
-      .ring { animation: ring 3s ease-out infinite; transform-origin: 120px 130px; }
-      .fade1 { animation: fade 0.8s ease-out 0.2s both; }
-      .fade2 { animation: fade 0.8s ease-out 0.5s both; }
-      .fade3 { animation: fade 0.8s ease-out 0.8s both; }
-      @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
-      @keyframes ring { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(1.6); opacity: 0; } }
-      @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      .eyebrow { fill: #a78bfa; font-size: 11px; font-weight: 600; letter-spacing: 2px; }
+      .title { fill: #f0f6fc; font-size: 40px; font-weight: 700; letter-spacing: 1px; }
+      .subtitle { fill: #8b949e; font-size: 15px; }
+      .live { fill: #3fb950; font-size: 12px; font-weight: 600; }
+      .node { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+      .nlabel { fill: #e6edf3; font-size: 13px; font-weight: 600; }
+      .ncap { fill: #7d8590; font-size: 11px; }
+      .ring { fill: none; stroke: #8b5cf6; stroke-width: 1; }
+      .in { animation: in 0.9s ease-out both; }
+      .in2 { animation: in 0.9s ease-out 0.25s both; }
+      @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
     </style>
   </defs>
 
-  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="899" height="259" rx="18" fill="none" stroke="#30363d"/>
+  <g clip-path="url(#card)">
+    <rect width="900" height="236" fill="url(#bg)"/>
 
-  <circle class="ring" cx="120" cy="130" r="60" fill="none" stroke="#8b5cf6" stroke-width="2"/>
-  <circle class="pulse" cx="120" cy="130" r="70" fill="url(#orb)"/>
-  <circle cx="120" cy="130" r="26" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-  <text x="120" y="137" text-anchor="middle" fill="#e9d5ff" font-size="20" font-weight="700">AI</text>
+    <g transform="translate(800 60)">
+      <circle class="ring" r="34" opacity="0.35"/>
+      <circle class="ring" r="58" opacity="0.2"/>
+      <circle class="ring" r="82" opacity="0.1"/>
+      <circle class="ring" r="34">
+        <animate attributeName="r" values="34;110" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle class="ring" r="34">
+        <animate attributeName="r" values="34;110" dur="4s" begin="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0" dur="4s" begin="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="10" fill="url(#accent)" opacity="0.9"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="235" rx="16" fill="none" stroke="#30363d"/>
+  <rect x="40" y="0" width="64" height="2" fill="url(#accent)"/>
 
-  <g class="fade1">
-    <text x="220" y="78" fill="url(#title)" font-size="46" font-weight="800" letter-spacing="6">AURA</text>
-    <text x="222" y="104" fill="#8b949e" font-size="15">Official AI assistant of Dhirubhai Ambani University · aura.dau.ac.in</text>
+  <g class="in">
+    <text class="eyebrow" x="40" y="40">FLAGSHIP · TEAM PROJECT</text>
+    <text class="title" x="38" y="86">AURA</text>
+    <circle cx="160" cy="73" r="4" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text class="live" x="171" y="77">Live · aura.dau.ac.in</text>
+    <text class="subtitle" x="40" y="114">AI assistant for Dhirubhai Ambani University, with agentic RAG over campus knowledge.</text>
   </g>
 
-  <g class="fade2">
-    <path d="M 252 172 H 828" stroke="url(#line)" stroke-width="2" stroke-dasharray="6 6">
-      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/>
-    </path>
+  <g class="in2">
+    <g stroke="#3d444d" stroke-width="1.5">
+      <line x1="184" y1="176" x2="209" y2="176"/>
+      <line x1="353" y1="176" x2="378" y2="176"/>
+      <line x1="522" y1="176" x2="547" y2="176"/>
+      <line x1="691" y1="176" x2="716" y2="176"/>
+    </g>
+    <g fill="#a78bfa">
+      <circle r="2.5"><animateMotion dur="1.6s" repeatCount="indefinite" path="M184 176 H209"/></circle>
+      <circle r="2.5"><animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M353 176 H378"/></circle>
+      <circle r="2.5"><animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" path="M522 176 H547"/></circle>
+      <circle r="2.5"><animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite" path="M691 176 H716"/></circle>
+    </g>
 
-    <rect class="node" x="222" y="152" width="96" height="40" rx="10"/>
-    <text class="lbl" x="270" y="176" text-anchor="middle">Next.js PWA</text>
+    <rect class="node" x="40" y="150" width="144" height="52" rx="10"/>
+    <text class="nlabel" x="56" y="172">Next.js 16 PWA</text>
+    <text class="ncap" x="56" y="190">Interface</text>
 
-    <rect class="node" x="344" y="152" width="96" height="40" rx="10"/>
-    <text class="lbl" x="392" y="176" text-anchor="middle">FastAPI</text>
+    <rect class="node" x="209" y="150" width="144" height="52" rx="10"/>
+    <text class="nlabel" x="225" y="172">FastAPI</text>
+    <text class="ncap" x="225" y="190">Gateway · auth · RBAC</text>
 
-    <rect class="node" x="466" y="152" width="96" height="40" rx="10"/>
-    <text class="lbl" x="514" y="176" text-anchor="middle">LangGraph</text>
+    <rect class="node" x="378" y="150" width="144" height="52" rx="10"/>
+    <text class="nlabel" x="394" y="172">LangGraph</text>
+    <text class="ncap" x="394" y="190">Agent orchestration</text>
 
-    <rect class="node" x="588" y="152" width="110" height="40" rx="10"/>
-    <text class="lbl" x="643" y="176" text-anchor="middle">Qdrant + BM25</text>
+    <rect class="node" x="547" y="150" width="144" height="52" rx="10"/>
+    <text class="nlabel" x="563" y="172">Qdrant + BM25</text>
+    <text class="ncap" x="563" y="190">Hybrid retrieval</text>
 
-    <rect class="node" x="724" y="152" width="140" height="40" rx="10"/>
-    <text class="lbl" x="794" y="176" text-anchor="middle">vLLM · Qwen3-32B</text>
-
-    <circle r="4" fill="#c4b5fd">
-      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 270 172 H 794"/>
-      <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="4" fill="#93c5fd">
-      <animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M 270 172 H 794"/>
-      <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <g class="fade3">
-    <text class="sub" x="222" y="224">Agentic RAG · role-based access · ERP lookups · Google Calendar booking · 4-node GPU cluster</text>
+    <rect class="node" x="716" y="150" width="144" height="52" rx="10"/>
+    <text class="nlabel" x="732" y="172">vLLM</text>
+    <text class="ncap" x="732" y="190">Qwen3-32B on GPU</text>
   </g>
 </svg>
