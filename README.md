@@ -144,16 +144,6 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <b>🛡️ CyberLens — Attack Forecasting</b><br/><br/>
-        <a href="https://github.com/Meetvirugama/Attack_Forecasting"><img src="https://img.shields.io/badge/View%20Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
-      </div>
-      <br/>
-      <p align="justify"><b>Smart India Hackathon 2026</b> (SIH26153). AI-based network attack forecasting from network traffic data with <b>PyTorch</b> models and a React dashboard. <a href="https://youtu.be/p0AGdyPQtA0">Demo video</a>.</p>
-      <br/>
-      <p align="center"><code>Python</code> <code>PyTorch</code> <code>React</code> <code>Cybersecurity</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
         <b>🧠 NexusIQ — Multimodal Q&amp;A Agent</b><br/><br/>
         <a href="https://github.com/Meetvirugama/NexusIQ"><img src="https://img.shields.io/badge/View%20Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </div>
@@ -162,8 +152,6 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
       <br/>
       <p align="center"><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>Vision</code> <code>TypeScript</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <div align="center">
         <b>🚌 TransitOps</b><br/><br/>
@@ -175,6 +163,8 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
       <br/>
       <p align="center"><code>React 19</code> <code>Node.js</code> <code>Express 5</code> <code>PostgreSQL</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <div align="center">
         <b>🤖 AI Club Platform</b><br/><br/>
@@ -186,8 +176,6 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
       <br/>
       <p align="center"><code>TypeScript</code> <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Gemini</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <div align="center">
         <b>🎯 CareerPath Pro</b><br/><br/>
@@ -199,7 +187,9 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
       <br/>
       <p align="center"><code>Python</code> <code>FastAPI</code> <code>XGBoost</code> <code>React</code></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
       <div align="center">
         <b>🗳️ CrowdPulse</b><br/><br/>
         <a href="https://github.com/Meetvirugama/CrowdPulse"><img src="https://img.shields.io/badge/View%20Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -211,33 +201,9 @@ Currently focused on **Agentic AI**, **repository-aware RAG**, and **production 
       <p align="center"><code>React</code> <code>Express</code> <code>Supabase</code> <code>JWT</code></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <b>🏪 AgroPlatform ERP</b><br/><br/>
-        <a href="https://github.com/Meetvirugama/OfflineStoreWebsite"><img src="https://img.shields.io/badge/View%20Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
-        <a href="https://offline-store-website.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
-      </div>
-      <br/>
-      <p align="justify">An <b>ERP system</b> for offline agricultural retail stores — inventory, sales and operations — built with React and a domain-driven Node.js backend.</p>
-      <br/>
-      <p align="center"><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Vite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
-        <b>🌳 ML Modal Explainer</b><br/><br/>
-        <a href="https://github.com/Meetvirugama/ML-MODAL-EXPLAINER"><img src="https://img.shields.io/badge/View%20Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
-        <a href="https://ml-modal-explainer.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
-      </div>
-      <br/>
-      <p align="justify">An interactive 3D ML algorithm visualizer built with <b>Three.js</b> and <b>GSAP</b>: real-time WebGL animations for Decision Trees, Random Forests and Logistic Regression.</p>
-      <br/>
-      <p align="center"><code>Three.js</code> <code>GSAP</code> <code>WebGL</code></p>
-    </td>
-  </tr>
 </table>
 
-**More on GitHub:** [NOTES](https://github.com/Meetvirugama/NOTES) (chapter-by-chapter notes on *Hands-On Machine Learning*, Ch 1–19) · [Robotics IE410](https://github.com/Meetvirugama/robotics-project-ie410) · [PDF Maker Tool](https://github.com/Meetvirugama/PDF_MAKER_TOOL77) · [QAMeet](https://github.com/Meetvirugama/QAMeet-Short-for-Question-and-Answer-Meeting) · [SchoolWebPage](https://github.com/Meetvirugama/SchoolWebPage)
+**More on GitHub:** [CyberLens (SIH 2026)](https://github.com/Meetvirugama/Attack_Forecasting) · [ML Modal Explainer](https://github.com/Meetvirugama/ML-MODAL-EXPLAINER) · [AgroPlatform ERP](https://github.com/Meetvirugama/OfflineStoreWebsite) · [NOTES](https://github.com/Meetvirugama/NOTES) · [Robotics IE410](https://github.com/Meetvirugama/robotics-project-ie410) · [PDF Maker Tool](https://github.com/Meetvirugama/PDF_MAKER_TOOL77) · [QAMeet](https://github.com/Meetvirugama/QAMeet-Short-for-Question-and-Answer-Meeting) · [SchoolWebPage](https://github.com/Meetvirugama/SchoolWebPage)
 
 ---
 
